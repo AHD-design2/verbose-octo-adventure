@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muster Gebäudereinigung</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: #222;
+      line-height: 1.6;
+      background: #f7f9fc;
+    }
+
+    header {
+      background: #123b5d;
+      color: white;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 22px;
+    }
+
+    header a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero {
+      background: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .hero h2 {
+      font-size: 42px;
+      margin-bottom: 15px;
+      color: #123b5d;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 30px;
+    }
+
+    .button {
+      display: inline-block;
+      background: #18a36b;
+      color: white;
+      padding: 14px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 60px 7%;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 35px;
+      color: #123b5d;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #123b5d;
+    }
+
+    .contact {
+      text-align: center;
+      background: #123b5d;
+      color: white;
+    }
+
+    .contact h2 {
+      color: white;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0c2940;
+      color: white;
+    }
+
+    @media (max-width: 700px) {
+      .hero h2 {
+        font-size: 32px;
+      }
+
+      .services {
+        grid-template-columns: 1fr;
+      }
+
+      header {
+        flex-direction: column;
+        gap: 8px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Muster Gebäudereinigung</h1>
+    <a href="tel:+491234567890">📞 Jetzt anrufen</a>
+  </header>
+
+  <div class="hero">
+    <h2>Sauberkeit, auf die Sie zählen können.</h2>
+    <p>Professionelle Gebäudereinigung für Unternehmen und Privatkunden.</p>
+    <a class="button" href="#kontakt">Kostenlos anfragen</a>
+  </div>
+
+  <section>
+    <h2>Unsere Leistungen</h2>
+
+    <div class="services">
+
+      <div class="card">
+        <h3>🏢 Büroreinigung</h3>
+        <p>Saubere und gepflegte Arbeitsplätze für Ihr Unternehmen.</p>
+      </div>
+
+      <div class="card">
+        <h3>🏠 Unterhaltsreinigung</h3>
+        <p>Zuverlässige regelmäßige Reinigung für Ihre Räumlichkeiten.</p>
+      </div>
+
+      <div class="card">
+        <h3>🪟 Fensterreinigung</h3>
+        <p>Saubere Fenster für einen klaren und gepflegten Eindruck.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>Warum wir?</h2>
+
+    <div class="services">
+
+      <div class="card">
+        <h3>Zuverlässig</h3>
+        <p>Pünktlichkeit und zuverlässige Arbeit gehören für uns dazu.</p>
+      </div>
+
+      <div class="card">
+        <h3>Gründlich</h3>
+        <p>Wir achten auf Details und arbeiten sorgfältig.</p>
+      </div>
+
+      <div class="card">
+        <h3>Flexibel</h3>
+        <p>Wir finden gemeinsam einen passenden Termin.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="contact" id="kontakt">
+    <h2>Kontakt</h2>
+    <p style="margin-bottom:20px;">
+      Sie benötigen eine professionelle Reinigung?
+    </p>
+
+    <a class="button" href="tel:+491234567890">
+      Jetzt Kontakt aufnehmen
+    </a>
+  </section>
+
+  <footer>
+    © 2026 Muster Gebäudereinigung
+  </footer>
+
+</body>
+</html>
